@@ -14,10 +14,10 @@ authors:
     active: true
     role: lead
 version:
-  release: 1.1.2
+  release: 1.2.0-alpha
   api: 1.0.0
 state:
-  release: ''
+  release: alpha
   api: stable
 license:
   identifier: GPL-3.0-only

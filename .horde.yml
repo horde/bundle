@@ -24,12 +24,12 @@ license:
   uri: https://www.gnu.org/licenses/gpl-3.0.html
 dependencies:
   required:
-    php: ^8.1
+    php: ^8.2
     composer:
-      horde/horde-installer-plugin: ^3.4
-      horde/horde: ^6
-      horde/routes: ^3
-      horde/hordectl: ^1
+      horde/horde-installer-plugin: ^3.7.0-alpha
+      horde/horde: ^6.4.0-alpha
+      horde/routes: ^3.1.0-alpha
+      horde/hordectl: ^1.2.0-alpha
 vendor: horde
 keywords:
   - root_component
